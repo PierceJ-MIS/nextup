@@ -21,15 +21,28 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 - Coming soon: my outside tool
 
 ## How to run it
-Coming soon
+To run my code, all you have to do is input each game that you have in your steam library, and the amount of hours you have on that game (separated by a comma). Next, just run each following cell and see all the data about what kind of games you love playing, are what games you should try next!
+
+EX:<img width="590" height="48" alt="image" src="https://github.com/user-attachments/assets/dd751c0d-8d1f-4132-8cf5-2be80d0d04b7" />
+
 
 ## Example output
 <img width="480" height="221" alt="image" src="https://github.com/user-attachments/assets/f89b9ce7-7559-4dae-846a-9d58e5f5757f" />
+<img width="493" height="257" alt="image" src="https://github.com/user-attachments/assets/ea3da07a-43b3-498e-83f7-7a7d58a5c4cb" />
+<img width="365" height="185" alt="image" src="https://github.com/user-attachments/assets/0f766c24-b4f9-494f-9d93-6d51eaed6ede" />
+<img width="545" height="241" alt="image" src="https://github.com/user-attachments/assets/629f415c-f20c-4e31-a74e-d4b094c4f3f7" />
+<img width="685" height="242" alt="image" src="https://github.com/user-attachments/assets/4063ec3a-7bc3-49e9-8e68-6f85331d8ef0" />
 
 
 
 ## AI Use Disclosure
-Coming soon
+* **I used AI tools while completing this work:** Yes
+* If yes:
+  * **Tools used (include all): gemini/claude
+  * **What I asked AI for (1-2 lines): I used claude to help me find the best ways to write each block of code to make it easy for anyone to use my product.
+  * **What I added, changed, or fixed in the AI's output (1-2 lines): I had to change claude's output to allow for gemini api key use.
+  * **What I designed and wrote entirely myself (1-2 lines): I used ai for majority of work but had it explain everything it was doing.
+* **I understand every line of code I am submitting:** Yes.
 
 ## Author
 Pierce Jennings
