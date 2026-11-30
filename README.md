@@ -21,7 +21,7 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 - Coming soon: Gemini API
 
 ## How to run it
-First, create a gemini api key and input it into your secrets tab in a google colab notebook. Then copy and paste each block of code from this repository. To run my code, all you have to do is input each game that you have in your steam library, and the amount of hours you have on that game (separated by a comma). Next, just run each following cell and see all the data about what kind of games you love playing, are what games you should try next!
+First, create a gemini api key secret called GOOGLE_API_KEY and input it into your secrets tab in a google colab notebook. Then copy and paste each block of code from this repository. To run my code, all you have to do is input each game that you have in your steam library, and the amount of hours you have on that game (separated by a comma). Next, just run each following cell and see all the data about what kind of games you love playing, are what games you should try next!
 
 EX:<img width="590" height="48" alt="image" src="https://github.com/user-attachments/assets/dd751c0d-8d1f-4132-8cf5-2be80d0d04b7" />
 
