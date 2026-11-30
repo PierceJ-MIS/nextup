@@ -18,7 +18,7 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 
 ## Built with
 - Python and pandas, in Google Colab
-- Coming soon: my outside tool
+- Coming soon: Gemini API
 
 ## How to run it
 To run my code, all you have to do is input each game that you have in your steam library, and the amount of hours you have on that game (separated by a comma). Next, just run each following cell and see all the data about what kind of games you love playing, are what games you should try next!
