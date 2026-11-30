@@ -24,7 +24,9 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 Coming soon
 
 ## Example output
-Coming soon
+<img width="480" height="221" alt="image" src="https://github.com/user-attachments/assets/f89b9ce7-7559-4dae-846a-9d58e5f5757f" />
+
+
 
 ## AI Use Disclosure
 Coming soon
