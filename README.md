@@ -11,7 +11,7 @@ My target market is all gamers, in need of a new exciting game to play, that are
 My app answers three questions:
 1. **Sub-question 1:** Which games has this gamer enjoyed in the past? ( Based on hours played)
 2. **Sub-question 2:** What genre of games does this gamer typically play? ( Based on game library) 
-3. **Sub-question 3:** What are the most popular games out right now in their niche?
+3. **Sub-question 3:** What are the most popular games out right now in their niche? (My idea)
 
 ## Data
 The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-games-dataset) on Kaggle, collected in March 2025. The dataset is shared under the MIT License by its creator, artermiloff. This repo uses `steam_games.csv`, a smaller file made for the course: the 1,000 games with the most reviews.
